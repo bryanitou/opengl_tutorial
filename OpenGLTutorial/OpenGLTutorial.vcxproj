@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{fd18b9b7-6185-4a40-8a29-bfe1382aaed1}</ProjectGuid>
+    <RootNamespace>OpenGLTutorial</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <IntDir>$(SolutionDir)$(Configuration)\Intermediate</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <IntDir>$(SolutionDir)$(Configuration)\Intermediate</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(SolutionDir)Dependencies\GLFW\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>glfw3.lib;opengl32.lib;User32.lib;Gdi32.lib;Shell32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)Dependencies\GLFW\lib-vc2022</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(SolutionDir)Dependencies\GLFW\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>glfw3.lib;opengl32.lib;User32.lib;Gdi32.lib;Shell32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(SolutionDir)Dependencies\GLFW\lib-vc2022</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(SolutionDir)Dependencies\GLFW\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)Dependencies\GLFW\lib-vc2022</AdditionalLibraryDirectories>
+      <AdditionalDependencies>glfw3.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(SolutionDir)Dependencies\GLFW\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)Dependencies\GLFW\lib-vc2022</AdditionalLibraryDirectories>
+      <AdditionalDependencies>glfw3.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Application.cpp" />
+    <ClCompile Include="src\Geometry\Point.cpp" />
+    <ClCompile Include="src\Geometry\Triangle\TriangleNew.cpp" />
+    <ClCompile Include="src\Refresh\Refresh.cpp" />
+    <ClCompile Include="Legacy\Triangle.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\build_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\build_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\compat_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\compat_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\compile_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\compile_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\context_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\context_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\deprecated.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\dir_13577e2d8b9423099662de029791bd7d.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\dir_7f92719a7fe62e5b064f87d7a3c220b1.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\dir_a788ef6c2b1e5b367804e0b6ccfd6f11.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\dir_b11153cd0f4fd04a7564cc166f482635.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\files.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\glfw3native_8h.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\glfw3native_8h_source.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\glfw3_8h.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\glfw3_8h_source.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__buttons.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__context.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__errors.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__gamepad__axes.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__gamepad__buttons.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__hat__state.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__init.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__input.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__joysticks.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__keys.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__mods.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__monitor.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__native.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__shapes.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__vulkan.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\group__window.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\index.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\input_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\input_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\internals_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\internal_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\intro_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\intro_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\main_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\monitor_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\monitor_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\moving_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\moving_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\news.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\news_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\pages.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\quick_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\quick_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\struct_g_l_f_wallocator.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\struct_g_l_f_wgamepadstate.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\struct_g_l_f_wgammaramp.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\struct_g_l_f_wimage.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\struct_g_l_f_wvidmode.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\topics.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\vulkan_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\vulkan_guide.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\window_8md.html" />
+    <None Include="3rdparties\glfw-3.4.bin.WIN32\docs\html\window_guide.html" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="3rdparties\glfw-3.4.bin.WIN32\include\GLFW\glfw3.h" />
+    <ClInclude Include="3rdparties\glfw-3.4.bin.WIN32\include\GLFW\glfw3native.h" />
+    <ClInclude Include="src\Geometry\Point.h" />
+    <ClInclude Include="src\Geometry\Triangle\TriangleNew.h" />
+    <ClInclude Include="src\Refresh\Refresh.h" />
+    <ClInclude Include="Legacy\Triangle.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

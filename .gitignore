@@ -1,0 +1,6 @@
+# Remove .vs file
+.vs
+
+# Remove debug and release code
+Debug
+Release
